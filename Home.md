@@ -4,11 +4,17 @@ this wiki will explain how to install, use and modify the PurpleByte Zombies scr
 
 ## how it works:
 the script will listen for a population create event and request the server to create a zombie at that location. then will cancel the normal population ped.
+
 the script can allow for animals to spawn normally or also block.
+
 the script will only create a configurable maximum of zombies around a player / area
+
 You can also increase the culling area for the zombies when no player is around
+
 you can change the zombie models, animations, attack animations, damage numbers, sound ranges, looking ranges, attack ranges and other things
+
 you can call a server command to create a horde at a location
+
 you can add safe zones (location + radius). zombies will not spawn at safe zones but can be lured
 
 ## PurpleByte Zombies can:
