@@ -11,3 +11,4 @@ you are done!
 
 the config file looks like this:
 
+`mew meow`
