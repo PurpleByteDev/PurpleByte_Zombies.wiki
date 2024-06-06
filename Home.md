@@ -9,7 +9,7 @@ the script will only create a configurable maximum of zombies around a player / 
 You can also increase the culling area for the zombies when no player is around
 you can change the zombie models, animations, attack animations, damage numbers, sound ranges, looking ranges, attack ranges and other things
 you can call a server command to create a horde at a location
-you can add safe zones (location + radius). zombies will not spawn at safe zones but can be lored
+you can add safe zones (location + radius). zombies will not spawn at safe zones but can be lured
 
 ## PurpleByte Zombies can:
 ### hear players:
