@@ -11,7 +11,7 @@ you are done!
 
 the config file looks like this:
 
-´
+`
 Config = {}
 
 Config.MaxZombies = 100                                                           -- Max zombies that will be spawned per player, not global
@@ -174,4 +174,4 @@ Config.AnimalList = {
     0xAD7844BB, --a_c_westy
 }
 
-´
+`
