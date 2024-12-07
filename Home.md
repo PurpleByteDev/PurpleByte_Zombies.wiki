@@ -1,6 +1,6 @@
 # Welcome to the PurpleByte_Zombies wiki!
 
-you can buy it from here: 
+you can buy it from here: https://purplebyte.tebex.io/PBZ
 
 this wiki will explain how to install, use and modify the PurpleByte Zombies script.
 
